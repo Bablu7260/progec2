@@ -1,0 +1,309 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+/* HEADER */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#000;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:gold;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+.user-icon{
+    font-size:22px;
+}
+
+/* HERO */
+
+.hero{
+    padding:80px 8%;
+}
+
+.hero-content{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:60px;
+    margin:20px 0;
+}
+
+.hero-text span{
+    color:gold;
+}
+
+.subtitle{
+    font-size:30px;
+    color:gold;
+    margin-bottom:20px;
+}
+
+.desc{
+    line-height:1.7;
+    max-width:500px;
+}
+
+.hero-image img{
+    width:420px;
+    border-radius:20px;
+}
+
+/* BUTTONS */
+
+.buttons{
+    margin-top:30px;
+    display:flex;
+    gap:20px;
+}
+
+.btn{
+    padding:14px 28px;
+    background:gold;
+    color:black;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:bold;
+    /* transition:0.3s; */
+}
+
+/* .btn:hover{
+    transform:translateY(-3px); */
+}
+
+.secondary{
+    background:transparent;
+    border:2px solid gold;
+    color:gold;
+}
+
+/* COUNTDOWN */
+
+.countdown{
+    display:flex;
+    gap:20px;
+    margin-top:50px;
+}
+
+.countdown-box{
+    background:#1d1d1d;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    min-width:100px;
+}
+
+.number{
+    font-size:30px;
+    color:gold;
+}
+
+/* PRODUCTS */
+
+.products-section{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+}
+
+.gold{
+    color:gold;
+}
+
+.section-subtitle{
+    text-align:center;
+    margin-top:10px;
+    color:#bbb;
+}
+
+.products-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    margin-top:50px;
+}
+
+.product-card{
+    background:#1a1a1a;
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-10px);
+}
+
+.product-card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.product-info{
+    padding:20px;
+}
+
+.tag{
+    background:gold;
+    color:black;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:12px;
+}
+
+.price-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:20px;
+}
+
+.btn-small{
+    background:gold;
+    color:black;
+    padding:10px 15px;
+    text-decoration:none;
+    border-radius:20px;
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+    padding:80px 8%;
+    background:#181818;
+}
+
+.testimonials-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-top:40px;
+}
+
+.testimonial-card{
+    background:#222;
+    padding:30px;
+    border-radius:15px;
+}
+
+.stars{
+    color:gold;
+    margin-bottom:15px;
+}
+
+/* NEWSLETTER */
+
+.newsletter{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.subscribe-form{
+    margin-top:30px;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.subscribe-form input{
+    padding:14px;
+    width:300px;
+    border:none;
+    border-radius:30px;
+}
+
+/* FOOTER */
+
+footer{
+    padding:30px;
+    background:black;
+    text-align:center;
+}
+
+.socials{
+    margin-top:15px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    font-size:20px;
+    color:gold;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero-text h1{
+        font-size:40px;
+    }
+
+    nav{
+        display:none;
+    }
+
+    .hero-content{
+        text-align:center;
+    }
+
+    .buttons{
+        justify-content:center;
+    }
+
+    .countdown{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .hero-image img{
+        width:100%;
+    }
+
+}
